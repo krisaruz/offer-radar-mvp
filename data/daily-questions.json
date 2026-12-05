@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-05",
   "dailyCount": 5,
   "questions": [
     {
@@ -1420,6 +1420,108 @@
         "tool-calling",
         "memory",
         "redis"
+      ]
+    },
+    {
+      "id": "nowcoder-f90131b9466d931f-q0",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "设计 Coding Agent，如何优化 Codex 2",
+      "question": "设计 Coding Agent，如何优化 Codex 2",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958355450813059072?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-f90131b9466d931f-q1",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "从架构上来讲 agent 有几层 4",
+      "question": "从架构上来讲 agent 有几层 4",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958355450813059072?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-f90131b9466d931f-q2",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "claudecode 的协调者模式的好处是什么 6",
+      "question": "claudecode 的协调者模式的好处是什么 6",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958355450813059072?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-f90131b9466d931f-q3",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "为什么 Claude Code 协调者模式要设计一个中心 Coordinator 8",
+      "question": "为什么 Claude Code 协调者模式要设计一个中心 Coordinator 8",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958355450813059072?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-f90131b9466d931f-q4",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "中心 agent 模式有哪些冲突，解决办法是什么 10",
+      "question": "中心 agent 模式有哪些冲突，解决办法是什么 10",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958355450813059072?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-f90131b9466d931f-q5",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "拆解任务的时候，怎么判断拆分粒度 12",
+      "question": "拆解任务的时候，怎么判断拆分粒度 12",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958355450813059072?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
       ]
     },
     {

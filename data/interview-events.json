@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-05",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3199,6 +3199,47 @@
         "project-deep-dive"
       ],
       "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-f90131b9466d931f",
+      "title": "2026-10-31_长鑫存储AI Agent开发面经分享（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958355450813059072?sourceSSR=search",
+      "sourceDate": "2026-12-05",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "Agent架构",
+            "测试设计",
+            "算法"
+          ],
+          "questions": [
+            "设计 Coding Agent，如何优化 Codex 2",
+            "从架构上来讲 agent 有几层 4",
+            "claudecode 的协调者模式的好处是什么 6",
+            "为什么 Claude Code 协调者模式要设计一个中心 Coordinator 8",
+            "中心 agent 模式有哪些冲突，解决办法是什么 10",
+            "拆解任务的时候，怎么判断拆分粒度 12"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ],
+      "recruitingType": "unspecified"
     }
   ],
   "derivedClusters": [
