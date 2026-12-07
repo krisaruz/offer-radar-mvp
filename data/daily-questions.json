@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "dailyCount": 5,
   "questions": [
     {
@@ -1869,6 +1869,20 @@
       "sourceHasAnswer": false,
       "answer": "",
       "tags": []
+    },
+    {
+      "id": "nowcoder-d3c51cd64d6342cb-q0",
+      "priority": 2,
+      "track": "通用",
+      "title": "自己的项目掌握到什么程度了？",
+      "question": "自己的项目掌握到什么程度了？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/530010347827187712?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "project-deep-dive"
+      ]
     },
     {
       "id": "agent-dev-multi-agent-vs-skills",

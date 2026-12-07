@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3240,6 +3240,138 @@
         "test-case-design"
       ],
       "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-7cbe87381887dbdd",
+      "title": "虾皮 Agent 一面追问：加了工具和分支算 Agent 吗？_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958859765302505472?sourceSSR=search",
+      "sourceDate": "2026-12-07",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "Agent架构",
+            "测试设计",
+            "大模型"
+          ],
+          "questions": [
+            "如果代码已经规定了必须「先搜索、再总结」，模型只是负责按要求生成搜索词参数，那么流程走向还是被代码捏着，也不算严格意义上的 Agent"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "project-deep-dive",
+        "test-case-design"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-d3c51cd64d6342cb",
+      "title": "双非本硕面试成都卓胜微嵌软一面凉经_牛客网",
+      "company": "未知公司",
+      "roleTrack": "通用",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/530010347827187712?sourceSSR=search",
+      "sourceDate": "2026-12-07",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖"
+          ],
+          "questions": [
+            "自己的项目掌握到什么程度了？"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "project-deep-dive"
+      ],
+      "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-90306f0b930539c5",
+      "title": "卓胜微（面经）-无锡-芯片产品工程师-已offer_牛客网",
+      "company": "未知公司",
+      "roleTrack": "通用",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/396744821715615744?sourceSSR=search",
+      "sourceDate": "2026-12-07",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "测试设计"
+          ],
+          "questions": [
+            "我职业规划，考了我很多职场应变题，我都按我的想法来答，问了我期望薪资，和已有Offer",
+            "我什么时候能到岗，能不能毕业前来实习",
+            "问薪资待遇，加班看法，人生选择之类的哲理性问题",
+            "8月16日，笔试，心理，个性，能力测试，专业笔试，总体难度中等偏低",
+            "9月3日，一面(技术面)，两个面试官，通过腾讯会议，面试了40多分钟",
+            "9月6日，二面(HR面)，一个小姐姐，非常专业，HR面好像都默认没有自我介绍，都是先从问你是在学校还是在实习开始，我说在实习，就问我在哪实习，为啥选这家公司等等"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "project-deep-dive",
+        "test-case-design"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-dc6ddf93d6b97255",
+      "title": "2023届化工渣硕秋招进展_牛客网",
+      "company": "未知公司",
+      "roleTrack": "通用",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/405087522492104704?sourceSSR=search",
+      "sourceDate": "2026-12-07",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "测试设计"
+          ],
+          "questions": [
+            "36*12=19"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "test-case-design"
+      ],
+      "recruitingType": "excluded"
     }
   ],
   "derivedClusters": [
