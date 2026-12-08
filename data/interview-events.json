@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3372,6 +3372,172 @@
         "test-case-design"
       ],
       "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-f514ee6f9a086eb6",
+      "title": "2026-11-12_阶跃星辰AI Agent评测算法岗一面、二面面经分享！（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959796129976102912?sourceSSR=search",
+      "sourceDate": "2026-12-08",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "Agent架构",
+            "测试设计",
+            "算法"
+          ],
+          "questions": [
+            "一个项目的痛点、pipeline、方法原理、评测集构建、与已有 benchmark 区别 3",
+            "一个项目的痛点、pipeline、方法原理、评测集构建、与已有 benchmark 区别 回答： 先把痛点定义成可观察的错误",
+            "自我介绍，项目被要求要求只讲与岗位最相关的 1-2 个 2",
+            "技术题： ① 用过哪些 harness、选一个讲原理",
+            "AI Coding 练习： ① 现场和 AI 对话探索 GDPval-AA，回答 是什么+源码 → 官方 rollout harness → rollout 如",
+            "日常手写还是 AI 写代码"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-a83e2df04fb17307",
+      "title": "2026-11-11_MiniMax大模型与Agent算法岗一面面经分享！（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959797580785815552?sourceSSR=search",
+      "sourceDate": "2026-12-08",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "RAG",
+            "Agent架构",
+            "测试设计"
+          ],
+          "questions": [
+            "你做过最像样的一个 Agent 项目是什么？",
+            "这个项目里，模型能力是瓶颈吗？",
+            "如果模型突然变强十倍，你这套系统里哪一部分可以直接删掉？",
+            "哪一部分删不掉？",
+            "你平时怎么用 AI Coding？",
+            "Plan 模式和 Agent 模式的区别，你在什么场景切？"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ],
+      "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-d637bfc37a04c136",
+      "title": "2026-10-26_携程Agent项目一面面经分享（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958352057415602176?sourceSSR=search",
+      "sourceDate": "2026-12-08",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "RAG",
+            "Agent架构",
+            "测试设计"
+          ],
+          "questions": [
+            "自我介绍，重点介绍你的Agent相关项目 2",
+            "基于用户意图的路由机制是怎么实现的？",
+            "路由模型准确率如何？",
+            "用户一条请求包含多个意图，系统该怎么处理？",
+            "完整介绍项目整体架构 7",
+            "项目支持历史记录导出吗？"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "algorithm",
+        "project-deep-dive"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-e63c973c211538ff",
+      "title": "2026-11-05_月之暗面大模型算法岗一面、二面面经分享！（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959437256941473792?sourceSSR=search",
+      "sourceDate": "2026-12-08",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "Agent架构",
+            "测试设计",
+            "算法"
+          ],
+          "questions": [
+            "reward 里有常数项吗 11",
+            "那你按重要性采样的方差来源推一下 17",
+            "reward 里有常数项吗 回答： 如果是在同一组每个回答的奖励上加同一个常数，正确的组内中心化会消去这个常数，标准差也不变，因此优势不会被“稀释”",
+            "自我介绍，重点讲和 RL 相关的部分",
+            "你们这轮训练多少 token，几张卡，跑了多久，失败重来过几次",
+            "基座是哪个，7B 还是 32B，为什么选这个尺寸"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ],
+      "recruitingType": "unspecified"
     }
   ],
   "derivedClusters": [

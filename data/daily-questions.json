@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "dailyCount": 5,
   "questions": [
     {
@@ -1515,6 +1515,216 @@
       "question": "拆解任务的时候，怎么判断拆分粒度 12",
       "sourcePlatform": "牛客",
       "sourceUrl": "https://www.nowcoder.com/discuss/958355450813059072?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-a83e2df04fb17307-q0",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "你做过最像样的一个 Agent 项目是什么？",
+      "question": "你做过最像样的一个 Agent 项目是什么？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959797580785815552?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-a83e2df04fb17307-q1",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "这个项目里，模型能力是瓶颈吗？",
+      "question": "这个项目里，模型能力是瓶颈吗？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959797580785815552?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-a83e2df04fb17307-q2",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "如果模型突然变强十倍，你这套系统里哪一部分可以直接删掉？",
+      "question": "如果模型突然变强十倍，你这套系统里哪一部分可以直接删掉？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959797580785815552?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-a83e2df04fb17307-q3",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "哪一部分删不掉？",
+      "question": "哪一部分删不掉？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959797580785815552?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-a83e2df04fb17307-q4",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "你平时怎么用 AI Coding？",
+      "question": "你平时怎么用 AI Coding？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959797580785815552?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-a83e2df04fb17307-q5",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "Plan 模式和 Agent 模式的区别，你在什么场景切？",
+      "question": "Plan 模式和 Agent 模式的区别，你在什么场景切？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959797580785815552?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-e63c973c211538ff-q0",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "reward 里有常数项吗 11",
+      "question": "reward 里有常数项吗 11",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959437256941473792?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-e63c973c211538ff-q1",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "那你按重要性采样的方差来源推一下 17",
+      "question": "那你按重要性采样的方差来源推一下 17",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959437256941473792?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-e63c973c211538ff-q2",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "reward 里有常数项吗 回答： 如果是在同一组每个回答的奖励上加同一个常数，正确的组内中心化会消...",
+      "question": "reward 里有常数项吗 回答： 如果是在同一组每个回答的奖励上加同一个常数，正确的组内中心化会消去这个常数，标准差也不变，因此优势不会被“稀释”",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959437256941473792?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-e63c973c211538ff-q3",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "自我介绍，重点讲和 RL 相关的部分",
+      "question": "自我介绍，重点讲和 RL 相关的部分",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959437256941473792?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-e63c973c211538ff-q4",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "你们这轮训练多少 token，几张卡，跑了多久，失败重来过几次",
+      "question": "你们这轮训练多少 token，几张卡，跑了多久，失败重来过几次",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959437256941473792?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-e63c973c211538ff-q5",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "基座是哪个，7B 还是 32B，为什么选这个尺寸",
+      "question": "基座是哪个，7B 还是 32B，为什么选这个尺寸",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/959437256941473792?sourceSSR=search",
       "sourceHasAnswer": false,
       "answer": "",
       "tags": [
