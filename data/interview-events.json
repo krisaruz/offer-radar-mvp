@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3538,6 +3538,90 @@
         "test-case-design"
       ],
       "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-44b8029a7469949b",
+      "title": "2026-11-22_DeepSeek大模型算法岗Agent Harness二面面经！（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960160839963545600?sourceSSR=search",
+      "sourceDate": "2026-12-09",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "RAG",
+            "Agent架构",
+            "MCP/工具调用"
+          ],
+          "questions": [
+            "挑选一个你最熟悉的Agent项目，梳理从用户输入到输出的完整链路，说明各环节输入输出 2",
+            "模型发起工具调用后，如何完成参数校验、权限校验、沙箱执行与结果回灌 4",
+            "长上下文溢出时，短期记忆如何压缩，如何规避关键信息丢失 6",
+            "多个Agent并发操作同一份资源，如何避免冲突，锁的粒度怎么选择 8",
+            "人机交互流程中用户驳回或者超时，任务如何兜底续跑 10",
+            "Agent内RAG在什么时机触发检索，query改写、重排序如何接入 12"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "tool-calling",
+        "memory",
+        "algorithm"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-3181ee77ada85fb7",
+      "title": "2026-10-25_华为大模型算法岗一面面经全解析（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/958350510338183168?sourceSSR=search",
+      "sourceDate": "2026-12-09",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "RAG",
+            "Agent架构",
+            "测试设计"
+          ],
+          "questions": [
+            "简要介绍过往实习与项目经历 2",
+            "Transformer基础原理是什么，时间复杂度如何计算，有哪些常用优化思路 4",
+            "FFN模块内部结构是怎样的，有哪些可替代的设计 6",
+            "MoE的运行原理是什么，路由专家、共享专家的含义 8",
+            "LoRA低秩适配的底层原理 10",
+            "GRPO去掉Critic网络的原因 12"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "algorithm",
+        "project-deep-dive"
+      ],
+      "recruitingType": "excluded"
     }
   ],
   "derivedClusters": [
