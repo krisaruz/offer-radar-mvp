@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "dailyCount": 5,
   "questions": [
     {
@@ -189,6 +189,35 @@
       "tags": [
         "algorithm",
         "project-deep-dive",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-06070b7292bf83d1-q0",
+      "priority": 1,
+      "track": "测开",
+      "title": "6到JDK1",
+      "question": "6到JDK1",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353154417899806720?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "redis",
+        "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-6ae79ef64b2e2195-q0",
+      "priority": 1,
+      "track": "测开",
+      "title": "手撕代码：两个整数数组的重叠部分",
+      "question": "手撕代码：两个整数数组的重叠部分",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353156733877035008?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
         "test-case-design"
       ]
     },
@@ -1732,6 +1761,114 @@
         "algorithm",
         "project-deep-dive",
         "test-case-design"
+      ]
+    },
+    {
+      "id": "nowcoder-0d1ce03b4ea6d393-q0",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "==、equals 和 hashCode 之间的关系是什么？",
+      "question": "==、equals 和 hashCode 之间的关系是什么？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960520889949302784?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "redis",
+        "mysql"
+      ]
+    },
+    {
+      "id": "nowcoder-0d1ce03b4ea6d393-q1",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "Java 常见集合有哪些？",
+      "question": "Java 常见集合有哪些？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960520889949302784?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "redis",
+        "mysql"
+      ]
+    },
+    {
+      "id": "nowcoder-0d1ce03b4ea6d393-q2",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "HashMap 的底层原理、扩容机制及哈希冲突解决方式是什么？",
+      "question": "HashMap 的底层原理、扩容机制及哈希冲突解决方式是什么？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960520889949302784?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "redis",
+        "mysql"
+      ]
+    },
+    {
+      "id": "nowcoder-0d1ce03b4ea6d393-q3",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "6 是相关转换阈值，实际行为还与插入、删除或拆分路径有关，不能背成“第八个节点必然立即树化”",
+      "question": "6 是相关转换阈值，实际行为还与插入、删除或拆分路径有关，不能背成“第八个节点必然立即树化”",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960520889949302784?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "redis",
+        "mysql"
+      ]
+    },
+    {
+      "id": "nowcoder-0d1ce03b4ea6d393-q4",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "ConcurrentHashMap 如何保证线程安全？",
+      "question": "ConcurrentHashMap 如何保证线程安全？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960520889949302784?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "redis",
+        "mysql"
+      ]
+    },
+    {
+      "id": "nowcoder-0d1ce03b4ea6d393-q5",
+      "priority": 2,
+      "track": "Agent开发",
+      "title": "进程和线程有什么区别？",
+      "question": "进程和线程有什么区别？",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960520889949302784?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "redis",
+        "mysql"
       ]
     },
     {

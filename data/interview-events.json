@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3622,6 +3622,108 @@
         "project-deep-dive"
       ],
       "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-0d1ce03b4ea6d393",
+      "title": "Java后端与Agent开发50道高频面试题详解！（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960520889949302784?sourceSSR=search",
+      "sourceDate": "2026-12-11",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "RAG",
+            "Agent架构",
+            "测试设计"
+          ],
+          "questions": [
+            "==、equals 和 hashCode 之间的关系是什么？",
+            "Java 常见集合有哪些？",
+            "HashMap 的底层原理、扩容机制及哈希冲突解决方式是什么？",
+            "6 是相关转换阈值，实际行为还与插入、删除或拆分路径有关，不能背成“第八个节点必然立即树化”",
+            "ConcurrentHashMap 如何保证线程安全？",
+            "进程和线程有什么区别？"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "memory",
+        "redis",
+        "mysql"
+      ],
+      "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-06070b7292bf83d1",
+      "title": "阿里一二面面经，测开岗_牛客网",
+      "company": "阿里巴巴",
+      "roleTrack": "测开",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353154417899806720?sourceSSR=search",
+      "sourceDate": "2026-12-11",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "测试设计",
+            "Redis"
+          ],
+          "questions": [
+            "6到JDK1"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "redis",
+        "test-case-design"
+      ],
+      "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-6ae79ef64b2e2195",
+      "title": "字节测开12面面经_牛客网",
+      "company": "字节跳动",
+      "roleTrack": "测开",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353156733877035008?sourceSSR=search",
+      "sourceDate": "2026-12-11",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [],
+          "questions": [
+            "手撕代码：两个整数数组的重叠部分"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "test-case-design"
+      ],
+      "recruitingType": "unspecified"
     }
   ],
   "derivedClusters": [
