@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-15",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3724,6 +3724,47 @@
         "test-case-design"
       ],
       "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-e201dcd97ee093a5",
+      "title": "2026-11-26_快手多模态大模型算法岗一二面面经分享！（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/960522347839090688?sourceSSR=search",
+      "sourceDate": "2026-12-15",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "Agent架构",
+            "测试设计",
+            "算法"
+          ],
+          "questions": [
+            "当模型的基础能力已经具备，怎样通过偏好反馈让它更符合目标，又怎样证明这种改进真实、可解释、可复现？",
+            "自我介绍 回答： 自我介绍应当让面试官迅速判断三件事：你解决过什么问题，亲自承担了哪部分工作，以及你怎样证明方案有效",
+            "DPO微调选什么评测指标？",
+            "为什么在当前模块做DPO？",
+            "DPO后其他指标是否出现退化？",
+            "FM场景下用GRPO，需要什么奖励模型？"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
+      ],
+      "recruitingType": "excluded"
     }
   ],
   "derivedClusters": [
