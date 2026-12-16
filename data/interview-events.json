@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3765,6 +3765,76 @@
         "test-case-design"
       ],
       "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-30f8560e9aba100e",
+      "title": "[银行面试系列]工行的上岸分享_牛客网",
+      "company": "未知公司",
+      "roleTrack": "通用",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353159241529761792?sourceSSR=search",
+      "sourceDate": "2026-12-16",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "测试设计",
+            "自动化",
+            "Redis"
+          ],
+          "questions": [
+            "5w 人，这个比例是完胜其他行",
+            "0 建设，在金融行业，率先实现国家大数据标准推进委员会制定的&quot;六大融合&quot;标准，想必其他行为领先水平",
+            "6 亿客户的品牌类分解，分解出客户是谁，客户端喜欢做什么，在哪里服务客户三大经典问题，为了回答客户是谁，使用了大数据和人工智能技术，通过用户画像，从客户分层，决",
+            "6 亿分为 19 个群体，并为客户打造专属的产品",
+            "5 分及以上"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "automation",
+        "redis",
+        "project-deep-dive",
+        "test-case-design"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-ed4660af6316683a",
+      "title": "offer比较：电信研究院，工行，农商行，海康威视，兴业数金_牛客网",
+      "company": "未知公司",
+      "roleTrack": "通用",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353158944350740480?sourceSSR=search",
+      "sourceDate": "2026-12-16",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [],
+          "questions": [
+            "愿不愿意考虑杭州的…顺带许愿工行软开体检和offer🙏🏻 4",
+            "电信研究院：base上海，总包n，外加4w的福利，想顺便了解里面的工作情况，有知情的兄弟姐妹也可以透露一下~ 2",
+            "工行软开：base上海，上周面试的，还没有结果，在等，面试时候也问了愿不愿意考虑杭州的…顺带许愿工行软开体检和offer🙏🏻 4",
+            "海康：base杭州，白菜价了，n+2",
+            "兴业数金：base上海，n+5"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [],
+      "recruitingType": "unspecified"
     }
   ],
   "derivedClusters": [

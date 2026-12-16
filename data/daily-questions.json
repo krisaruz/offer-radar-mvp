@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "dailyCount": 5,
   "questions": [
     {
@@ -2230,6 +2230,66 @@
       "tags": [
         "project-deep-dive"
       ]
+    },
+    {
+      "id": "nowcoder-ed4660af6316683a-q0",
+      "priority": 2,
+      "track": "通用",
+      "title": "愿不愿意考虑杭州的…顺带许愿工行软开体检和offer🙏🏻 4",
+      "question": "愿不愿意考虑杭州的…顺带许愿工行软开体检和offer🙏🏻 4",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353158944350740480?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": []
+    },
+    {
+      "id": "nowcoder-ed4660af6316683a-q1",
+      "priority": 2,
+      "track": "通用",
+      "title": "电信研究院：base上海，总包n，外加4w的福利，想顺便了解里面的工作情况，有知情的兄弟姐妹也可以透...",
+      "question": "电信研究院：base上海，总包n，外加4w的福利，想顺便了解里面的工作情况，有知情的兄弟姐妹也可以透露一下~ 2",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353158944350740480?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": []
+    },
+    {
+      "id": "nowcoder-ed4660af6316683a-q2",
+      "priority": 2,
+      "track": "通用",
+      "title": "工行软开：base上海，上周面试的，还没有结果，在等，面试时候也问了愿不愿意考虑杭州的…顺带许愿工行...",
+      "question": "工行软开：base上海，上周面试的，还没有结果，在等，面试时候也问了愿不愿意考虑杭州的…顺带许愿工行软开体检和offer🙏🏻 4",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353158944350740480?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": []
+    },
+    {
+      "id": "nowcoder-ed4660af6316683a-q3",
+      "priority": 2,
+      "track": "通用",
+      "title": "海康：base杭州，白菜价了，n+2",
+      "question": "海康：base杭州，白菜价了，n+2",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353158944350740480?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": []
+    },
+    {
+      "id": "nowcoder-ed4660af6316683a-q4",
+      "priority": 2,
+      "track": "通用",
+      "title": "兴业数金：base上海，n+5",
+      "question": "兴业数金：base上海，n+5",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353158944350740480?sourceSSR=search",
+      "sourceHasAnswer": false,
+      "answer": "",
+      "tags": []
     },
     {
       "id": "agent-dev-multi-agent-vs-skills",
