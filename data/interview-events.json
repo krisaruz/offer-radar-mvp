@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3829,6 +3829,74 @@
             "工行软开：base上海，上周面试的，还没有结果，在等，面试时候也问了愿不愿意考虑杭州的…顺带许愿工行软开体检和offer🙏🏻 4",
             "海康：base杭州，白菜价了，n+2",
             "兴业数金：base上海，n+5"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [],
+      "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-43f7b7ce8699cdbe",
+      "title": "AI Agent全栈研发岗高频面试题全解析！（持续更新！含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/962341885882671104?sourceSSR=search",
+      "sourceDate": "2026-12-17",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "RAG",
+            "Agent架构",
+            "MCP/工具调用"
+          ],
+          "questions": [
+            "说一下浏览器从输入网址到显示网页发生了什么 先说明请求可能命中本地资源、缓存或 Service Worker，并不总会完整走网络",
+            "TCP和UDP的区别？",
+            "TCP的三次握手和四次挥手的流程？",
+            "HTTP协议的构成，一个完整的HTTP请求流程是什么？",
+            "1 请求通常由请求行、头部、空行和可选消息体构成；响应由状态行、头部、空行和可选消息体构成",
+            "HTTP和HTTPS的区别？"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "tool-calling",
+        "memory",
+        "redis"
+      ],
+      "recruitingType": "unspecified"
+    },
+    {
+      "id": "nowcoder-e23696b26d3384ad",
+      "title": "上海 芯片厂 面经_牛客网",
+      "company": "未知公司",
+      "roleTrack": "通用",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/353158990068654080?sourceSSR=search",
+      "sourceDate": "2026-12-17",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [],
+          "questions": [
+            "公司及行业介绍："
           ]
         }
       ],
