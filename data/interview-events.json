@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -3977,6 +3977,48 @@
         "tool-calling",
         "algorithm",
         "project-deep-dive"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-cfbc00bf19cfc7a5",
+      "title": "2026-12-13 字节跳动多模态大模型算法岗实习一面面经分享！（含完整答案）_牛客网",
+      "company": "字节跳动",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/964156857969385472?sourceSSR=search",
+      "sourceDate": "2026-12-21",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "RAG",
+            "Agent架构",
+            "测试设计"
+          ],
+          "questions": [
+            "自我介绍环节 回答： 自我介绍要在 60—90 秒内交代方向、个人贡献和岗位匹配，让后续追问落在自己真正做过的事情上",
+            "统计多少请求；报准确率时说明任务定义、评测集和基线",
+            "面试官重点深挖 Agent 开发项目 回答： Agent 项目深挖通常沿着“为什么需要它、系统怎么运行、失败时怎么办、改进是否有效”展开",
+            "Agent 工作流编排具体细节 回答： 工作流编排的核心是把依赖、状态转移和失败处理写成可执行约束",
+            "企业级数据处理的实现方式与完整流程 回答： 企业级数据处理首先要保证数据身份、权限、版本和质量，再谈切片与向量化",
+            "RAG 落地细节问题 回答： RAG 落地要把错误拆成“知识是否存在、能否召回、排序是否合理、生成是否忠于证据”四层"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "algorithm",
+        "project-deep-dive",
+        "test-case-design"
       ],
       "recruitingType": "excluded"
     }
