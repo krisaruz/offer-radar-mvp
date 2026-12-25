@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-25",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -4019,6 +4019,48 @@
         "algorithm",
         "project-deep-dive",
         "test-case-design"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-3016be5109682853",
+      "title": "2026-12-14 字节跳动AI Agent算法岗二面面经分享！（含完整答案）_牛客网",
+      "company": "字节跳动",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/964154737593425920?sourceSSR=search",
+      "sourceDate": "2026-12-25",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "RAG",
+            "Agent架构",
+            "MCP/工具调用"
+          ],
+          "questions": [
+            "介绍实习经历与项目 回答： 介绍实习经历时，先让面试官知道自己负责哪一段链路，再讲模型、框架和工具",
+            "项目中Agent记忆如何实现 回答： Agent 记忆可以按生命周期拆成当前任务状态、近期对话、历史摘要与跨会话记忆",
+            "Agent记忆设计有哪些优化点 回答： 优化记忆应先定位“写错了、找不到、找到了但不该用，还是压缩时丢了约束”",
+            "结合项目说明Tool与Skill的区别 回答： Tool 提供可以被调用的操作；Skill 组织完成某类任务的方法、资料和可复用步骤",
+            "阐述RAG召回原理、文本切分策略及项目实际做法 回答： RAG 召回要从知识库中找到能支持当前答案的证据",
+            "项目最大收获 回答： “最大收获”应体现判断和工作方法发生了什么变化"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "rag",
+        "tool-calling",
+        "memory",
+        "mysql"
       ],
       "recruitingType": "excluded"
     }
