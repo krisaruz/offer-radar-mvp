@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -4061,6 +4061,48 @@
         "tool-calling",
         "memory",
         "mysql"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-2a43b8d36e35fb8b",
+      "title": "2026-12-17 虾皮AI Agent研发岗二面面经分享！（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/964149071369768960?sourceSSR=search",
+      "sourceDate": "2026-12-26",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "Agent架构",
+            "MCP/工具调用",
+            "测试设计"
+          ],
+          "questions": [
+            "如果要实现 ReAct 模式，基于 Agent Loop 具体怎么搭 回答： ReAct 可以落在一个反复执行“模型决策 → 工具动作 → 结果观察”的 Age",
+            "工具调用的权限要做硬性管控，整体方案怎么设计 回答： 硬性管控要落在模型无法改写、调用方无法绕过的执行路径上",
+            "不做执行前校验，改成 Post-tool use（执行后管控），你会怎么实现 回答： 首先说明边界：如果工具已经发送了邮件、转账或把数据写入外部系统，Post-",
+            "从工程角度，能不能直接改造工具本身，而不是只在外层包一层 回答： 可以改造工具本身，而且当工具是自己控制的业务入口时，应把关键约束沉到工具或后端服务内",
+            "工具是不是你自己开发的，工具对应的后端服务是不是你发布维护的 回答： 这道题考察实际控制范围和工程责任，应如实区分三层：工具的描述与适配、后端业务实现、服务发布",
+            "如果工具只有写权限，而且 Agent 上下文里带着调用方的用户信息，工具只对部分用户开放，这种权限怎么做 回答： 先澄清“只有写权限”指什么：是工具仅提供写接口"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "tool-calling",
+        "redis",
+        "algorithm",
+        "project-deep-dive"
       ],
       "recruitingType": "excluded"
     }
