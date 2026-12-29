@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-29",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -4102,6 +4102,39 @@
         "tool-calling",
         "redis",
         "algorithm",
+        "project-deep-dive"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-eb15e08f4dc3bc74",
+      "title": "百度 大模型平台后端实习二面面经_牛客网",
+      "company": "未知公司",
+      "roleTrack": "通用",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/567105658588246016?sourceSSR=search",
+      "sourceDate": "2026-12-29",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "大模型"
+          ],
+          "questions": [
+            "进阶版的如果开多次根号该如何处理，还问了如果是高次函数二分法还能求解嘛，牵扯到了深度学习中学习率和冲量的方法，没想到一道题能问这么深 4、反问，实习能接触大模型",
+            "自我介绍 2、深挖腾讯实习项目 ，聊了快半小时(面试官也没想到AILab会接这么多业务，有的细节没讲好面试官没听懂) 3、代码题: 求一个数的开方根，写了二分后",
+            "反问，实习能接触大模型sdk开发，模型训练，少部份模型部署方面的东西"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
         "project-deep-dive"
       ],
       "recruitingType": "excluded"
