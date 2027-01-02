@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-02",
   "scopeNote": "Auto-collected from public sources via GitHub Actions daily run.",
   "events": [
     {
@@ -4136,6 +4136,48 @@
       "takeaways": [],
       "tags": [
         "project-deep-dive"
+      ],
+      "recruitingType": "excluded"
+    },
+    {
+      "id": "nowcoder-fbf3eb8caa051c89",
+      "title": "2026-12-26 蔚来AI Agent 开发岗一面与二面面经分享！（含完整答案）_牛客网",
+      "company": "未知公司",
+      "roleTrack": "Agent开发",
+      "seniority": "未说明招聘类型",
+      "sourcePlatform": "牛客",
+      "sourceUrl": "https://www.nowcoder.com/discuss/968210232126054400?sourceSSR=search",
+      "sourceDate": "2027-01-02",
+      "evidenceLevel": "medium",
+      "rounds": [
+        {
+          "name": "技术面",
+          "durationMin": null,
+          "durationLabel": "未标注时长",
+          "interviewer": "技术面试官",
+          "focus": [
+            "项目深挖",
+            "Agent架构",
+            "MCP/工具调用",
+            "测试设计"
+          ],
+          "questions": [
+            "上一段实习中是否实际使用过 Agent？",
+            "自研 Agent Harness 主要解决什么痛点？",
+            "Harness 是基于什么技术栈实现的？",
+            "长任务执行初期已经完成拆解，但后续执行容易偏离目标，多次修正仍无法回到主线",
+            "长任务中上下文持续膨胀，常见的压缩、裁剪和分层保留策略有哪些？",
+            "实际运行过的最长任务是什么？"
+          ]
+        }
+      ],
+      "takeaways": [],
+      "tags": [
+        "agent-architecture",
+        "tool-calling",
+        "memory",
+        "automation",
+        "algorithm"
       ],
       "recruitingType": "excluded"
     }
